@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="popup-header">
+      <div class="brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        <span>SKOOL DL</span>
+      </div>
+      <span class="version">v1.0.0</span>
+    </header>
+
+    <div id="not-skool" class="state-message" style="display:none;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2">
+        <circle cx="12" cy="12" r="10"/>
+        <line x1="15" y1="9" x2="9" y2="15"/>
+        <line x1="9" y1="9" x2="15" y2="15"/>
+      </svg>
+      <p>Navigate to <strong>skool.com</strong> and play a video to detect streams.</p>
+    </div>
+
+    <div id="no-streams" class="state-message" style="display:none;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <p>No video streams detected yet.<br><strong>Play a video</strong> on this page to detect it.</p>
+    </div>
+
+    <div id="streams-container" style="display:none;">
+      <div class="streams-header">
+        <span id="stream-count">0 STREAMS</span>
+        <button id="clear-all" class="clear-btn">CLEAR</button>
+      </div>
+      <div id="streams-list"></div>
+    </div>
+
+    <footer class="popup-footer">
+      <span>Works with Mux, Vimeo, YouTube embeds</span>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
